@@ -1,8 +1,8 @@
-## PushbulletSDK ##
+## FlipDriveSDK ##
 
-`Download:`[https://github.com/loudKode/PushbulletSDK/releases](https://github.com/loudKode/PushbulletSDK/releases)<br>
+`Download:`[https://github.com/jamesheck2019/FlipDriveSDK/releases](https://github.com/jamesheck2019/FlipDriveSDK/releases)<br>
 `NuGet:`
-[![NuGet](https://img.shields.io/nuget/v/DeQmaTech.PushbulletSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.PushbulletSDK)<br>
+[![NuGet](https://img.shields.io/nuget/v/DeQmaTech.FlipDriveSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.FlipDriveSDK)<br>
 
 # Functions:
 * UserInfo	
@@ -27,12 +27,14 @@
 # Example:
 **get access token**
 ```vb.net
-Dim rslt = PushbulletSDK.GetToken.Get_Token("ClientID", "RedirectUrl")
+Dim rslt = FlipDriveSDK.GetToken.Get_Token("username", "password")
 ```
 
 **set client**
 ```vb.net
-Dim cLENT As PushbulletSDK.IClient = New PushbulletSDK.PClient("token")
+Dim cLENT As FlipDriveSDK.IClient = New FlipDriveSDK.FClient("token", Nothing, TimeSpan.FromMinutes(60), False)
+OR
+Dim cLENT As FlipDriveSDK.IClient = New FlipDriveSDK.FClient("username", "password", Nothing, TimeSpan.FromMinutes(60), False)
 ```
 
 **set client with proxy**

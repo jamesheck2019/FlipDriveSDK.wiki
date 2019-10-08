@@ -5,24 +5,25 @@
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.FlipDriveSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.FlipDriveSDK)<br>
 
 # Functions:
-* UserInfo	
-* Device - Delete
-* Device - Create
-* Device - Update
-* Device - List
-* Channel - Mute
-* Channel - Leave
-* Channel - Join
-* Channel - List
-* Push - Upload
-* Push - List
-* Push - SendToDevice
-* Push - SendToEmail
-* Push - SendToChannel
-* Push - SendToAllAppUsers
-* Push - MarkedAsSeen
-* Push - Delete
-* Push - Clear
+* UserInfo
+* List
+* Upload
+* CreateNewFolder
+* Rename
+* Move
+* Trash
+* Delete
+* DownloadAsStream
+* Download
+* FileThumbnail
+* AddToFavorite
+* RemoveFromFavorite
+* ListRecents
+* ListFavorites
+* ListRecycleBin
+* EmptyRecycleBin
+* Search
+
 
 # Example:
 **get access token**

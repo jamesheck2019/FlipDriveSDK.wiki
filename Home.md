@@ -40,24 +40,21 @@ Dim cLENT As FlipDriveSDK.IClient = New FlipDriveSDK.FClient("username", "passwo
 
 **set client with proxy**
 ```vb.net
-Dim roxy = New BackBlazeSDK.ProxyConfig With {.ProxyIP = "172.0.0.0", .ProxyPort = 80, .ProxyUsername = "myname", .ProxyPassword = "myPass", .SetProxy = true}
-Dim cLENT As PushbulletSDK.IClient = New PushbulletSDK.PClient("token",roxy)
+Dim roxy = New FlipDriveSDK.ProxyConfig With {.ProxyIP = "172.0.0.0", .ProxyPort = 80, .ProxyUsername = "myname", .ProxyPassword = "myPass", .SetProxy = true}
+Dim cLENT As FlipDriveSDK.IClient = New FlipDriveSDK.FClient("username", "password", roxy, TimeSpan.FromMinutes(60), False)
 ```
-# Device #
 
-----------
-
-**List Devices**
+**List**
 ```vb.net
-Dim RSLT = Await cLENT.Device.List()
-For Each dev In RSLT.devices
-    DataGridView1.Rows.Add(dev.isExists, dev.iden, dev.manufacturer, dev.model)
+Dim RSLT = Await cLENT.List("", FlipDriveSDK.utilitiez.FilterEnum.all, FlipDriveSDK.utilitiez.SortEnum.Name, 1000)
+For Each fold In RSLT.data.items
+    DataGridView1.Rows.Add(fold.ID, fold.name, fold.link, fold.extension, fold.FileOrFolder, fold.direct, ISisFunctions.Bytes_To_KbMbGb.SetBytes(fold.size), fold.link)
 Next
 ```
 
-**create new Device**
+**create new Folder**
 ```vb.net
-Dim RSLT = Await cLENT.Device.Create("name", "win10", "micro", "1.0.0", iconEnum.desktop, Nothing)
+Dim RSLT = Await cLENT.CreateNewFolder("parent folder id", "gogo2")
 ```
 
 **update Device**

@@ -57,9 +57,9 @@ Next
 Dim RSLT = Await cLENT.CreateNewFolder("parent folder id", "gogo2")
 ```
 
-**update Device**
+**delete file/folder**
 ```vb.net
-Dim RSLT = Await cLENT.Device.Update("device ID", "name", "win10", "micro", "1.0.0", iconEnum.desktop, Nothing)
+Dim RSLT = Await cLENT.Delete("file/folder ID")
 ```
 
 **upload local file with progress tracking**

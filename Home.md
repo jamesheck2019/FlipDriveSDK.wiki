@@ -54,6 +54,7 @@
 1. Delete
 1. Path
 1. Metadate
+1. EditDescription
 
 **Folders**
 1. RemoveFromFavorite
@@ -76,7 +77,7 @@
 1. List
 1. ListFiles
 1. ListFolders
-
+1. EditDescription
 
 
 # CodeMap:

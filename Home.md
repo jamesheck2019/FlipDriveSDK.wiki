@@ -17,65 +17,65 @@
 
 # List of functions:
 **Token**
-Token
-Signup
+1. Token
+1. Signup
 
 **Main Drive**
-DriveInfo
-EditDescription
-UserInfo
-ListRecents
-ListFavorites
-ListRecycleBin
-EmptyRecycleBin
-Search
+1. DriveInfo
+1. EditDescription
+1. UserInfo
+1. ListRecents
+1. ListFavorites
+1. ListRecycleBin
+1. EmptyRecycleBin
+1. Search
 
 **Files**
-RemoveFromFavorite
-AddToFavorite
-Move
-Exists
-UnTrash
-Trash
-Delete
+1. RemoveFromFavorite
+1. AddToFavorite
+1. Move
+1. Exists
+1. UnTrash
+1. Trash
+1. Delete
 
 **File**
-Thumbnail
-DownloadAsStream
-Download
-Rename
-DirectUrl
-Move
-UnTrash
-ImagePreview
-Trash
-ImagePreviewUrl
-Exists
-Delete
-Path
-Metadate
+1. Thumbnail
+1. DownloadAsStream
+1. Download
+1. Rename
+1. DirectUrl
+1. Move
+1. UnTrash
+1. ImagePreview
+1. Trash
+1. ImagePreviewUrl
+1. Exists
+1. Delete
+1. Path
+1. Metadate
 
 **Folders**
-RemoveFromFavorite
-AddToFavorite
-Move
-Exists
-UnTrash
-Trash
-Delete
+1. RemoveFromFavorite
+1. AddToFavorite
+1. Move
+1. Exists
+1. UnTrash
+1. Trash
+1. Delete
 
 **Folder**
-Upload
-Create
-Rename
-Move
-Exists
-Trash
-Delete
-Metadate
-List
-ListFiles
-ListFolders
+1. Upload
+1. Create
+1. Rename
+1. Move
+1. Exists
+1. Trash
+1. Delete
+1. Metadate
+1. List
+1. ListFiles
+1. ListFolders
 
 
 

@@ -3,6 +3,9 @@
 `Download:`[https://github.com/jamesheck2019/FlipDriveSDK/releases](https://github.com/jamesheck2019/FlipDriveSDK/releases)<br>
 `NuGet:`
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.FlipDriveSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.FlipDriveSDK)<br>
+`Help:`
+[https://github.com/jamesheck2019/FlipDriveSDK/wiki](https://github.com/jamesheck2019/FlipDriveSDK/wiki)<br>
+
 
 **Features**
 * Assemblies for .NET 4.5.2 and .NET Standard 2.0 and .NET Core 2.1

@@ -12,25 +12,68 @@
 * Proxy Support
 * Upload/Download cancellation support
 
-# Functions:
-* UserInfo
-* List
-* Upload
-* CreateNewFolder
-* Rename
-* Move
-* Trash
-* Delete
-* DownloadAsStream
-* Download
-* FileThumbnail
-* AddToFavorite
-* RemoveFromFavorite
-* ListRecents
-* ListFavorites
-* ListRecycleBin
-* EmptyRecycleBin
-* Search
+# List of functions:
+**Token**
+Token
+Signup
+
+**Main Drive**
+DriveInfo
+EditDescription
+UserInfo
+ListRecents
+ListFavorites
+ListRecycleBin
+EmptyRecycleBin
+Search
+
+**Files**
+RemoveFromFavorite
+AddToFavorite
+Move
+Exists
+UnTrash
+Trash
+Delete
+
+**File**
+Thumbnail
+DownloadAsStream
+Download
+Rename
+DirectUrl
+Move
+UnTrash
+ImagePreview
+Trash
+ImagePreviewUrl
+Exists
+Delete
+Path
+Metadate
+
+**Folders**
+RemoveFromFavorite
+AddToFavorite
+Move
+Exists
+UnTrash
+Trash
+Delete
+
+**Folder**
+Upload
+Create
+Rename
+Move
+Exists
+Trash
+Delete
+Metadate
+List
+ListFiles
+ListFolders
+
 
 
 # CodeMap:

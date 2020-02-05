@@ -22,7 +22,6 @@
 
 **Main Drive**
 1. DriveInfo
-1. EditDescription
 1. UserInfo
 1. ListRecents
 1. ListFavorites
